@@ -38,7 +38,7 @@ module shift_reg (
 endmodule
 Testbench Program
 
-
+ 
 module tb6;
     reg  clk, rst, sin;
     wire sout;
